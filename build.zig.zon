@@ -1,0 +1,41 @@
+.{
+    .name = .tpm2_tss,
+    .version = "4.1.3",
+    .fingerprint = 0xc353b2819020456b, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .upstream = .{
+            .url = "https://github.com/tpm2-software/tpm2-tss/releases/download/4.1.3/tpm2-tss-4.1.3.tar.gz",
+            .hash = "N-V-__8AAAyV8gCPuhynL0mRkwqgHj_F9RUec2naDGi4Mfd9",
+        },
+        .mbedtls = .{ .path = "../mbedtls" },
+        .jsonc = .{
+            .url = "git+https://github.com/allyourcodebase/json-c?ref=master#3f38d48942f199d7065ac53b7f398352a3f9a1ef",
+            .hash = "jsonc-0.18.0-DbRvtlMdAAB6907Xw8M9RtnPkY7v4Gonf1LKMszEFZjG",
+        },
+        .@"util-linux" = .{
+            .url = "git+https://github.com/util-linux/util-linux?ref=v2.41.2#3410c4bf80207ceea017a0062c0298c767dcc0e2",
+            .hash = "N-V-__8AAP7g7QOO-dkgMI6pMpGCT3fewDSQv-8feLBdegzD",
+        },
+        .curl = .{ .path = "../curl" },
+        .openssl = .{
+            .path = "../openssl",
+        },
+        .libusb = .{
+            .path = "../libusb",
+        },
+        .libtpms = .{
+            .path = "../libtpms",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "config.h.in",
+        "config.zig",
+        // For example...
+        //"LICENSE",
+        //"README.md",
+    },
+}
